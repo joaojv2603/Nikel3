@@ -1,0 +1,28 @@
+.background-city{
+    background: 
+    linear-gradient(rgba(255,255,255,1.4), rgba(0,0,0,0.8)),
+    url("../imagens/image.png") repeat-x center bottom;
+    
+}
+
+label,
+.form-text,
+.form-check-label {
+    color: black;
+}
+
+main {
+    padding-bottom: 150px;
+}
+
+body {
+    background-color: #000; 
+    color: #fff; 
+}
+
+.card {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: none;
+    box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
